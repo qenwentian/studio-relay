@@ -1,0 +1,8 @@
+@echo off
+cd /d "%~dp0"
+set MCP_AUTH_TOKEN=REPLACE_WITH_YOUR_RANDOM_32_CHAR_TOKEN
+set MCP_PORT=3000
+set BRIDGE_PORT=44771
+set CHRIS_MCP_ENABLED=1
+if not exist dist\index.js call npm run build
+node dist\index.js
